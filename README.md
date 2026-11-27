@@ -59,11 +59,13 @@ npm run dev
 
 Открой `http://127.0.0.1:5173`. Vite перенаправляет `/api` на локальный PHP-сервер на порту 8081. Для остановки локального API и базы запусти `.\stop-local.ps1`.
 
+Каталог `work/` с локальными PHP/MariaDB и данными базы не входит в GitHub. На другом компьютере настрой XAMPP по следующему разделу.
+
 ## Запуск с XAMPP
 
 После завершения установки XAMPP:
 
-1. В XAMPP Control Panel нажми **Start** у Apache и MySQL.
+1. Если локальный сервер проекта уже запущен, сначала выполни `.\stop-local.ps1`, чтобы освободить порт MySQL 3306. Затем в XAMPP Control Panel нажми **Start** у Apache и MySQL.
 2. Скопируй папку `api` проекта в `C:\xampp\htdocs\api`.
 3. Открой `http://localhost/phpmyadmin`, создай базу `stride_store` и импортируй файл `database.sql`.
 4. В корне проекта создай файл `.env.local` со строкой `VITE_API_BASE=http://localhost/api`.
