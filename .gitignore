@@ -3,7 +3,9 @@ dist/
 .env
 .env.local
 *.log
+!work/**/*.log
 
-work/
+!work/
+!work/**
 .vs/
 
